@@ -95,7 +95,7 @@ Para el desarrollo del curso y las actividades de investigación, son requeridas
 El curso, los diferentes talleres prácticos y las actividades complementarias a realizar por los participantes, se ejemplifican o evalúan a través de un caso de estudio general correspondiente al **_“Análisis de impactos ambientales producidos por la expansión o re-densificación de áreas urbanizadas en la cuenca hidrográfica del Río Bogotá”_**.
 
 
-## :large_blue_circle: Módulo 1 - Introducción y conceptos básicos
+## :large_blue_circle: Módulo 1. Introducción y conceptos básicos
 
 **Objetivo**: Introducir los elementos y principios de SIG para la elaboración de Estudios Ambientales.
 
@@ -111,7 +111,7 @@ El curso, los diferentes talleres prácticos y las actividades complementarias a
 > En el Módulo 1 no se realiza autoevaluación, las competencias y habilidades aprendidas son evaluadas a través de quices de conocimiento y habilidad. 
 
 
-## :large_blue_circle: Módulo 2 - Estudios ambientales - Línea base
+## :large_blue_circle: Módulo 2. Estudios ambientales - Línea base
 
 **Objetivo**: Detallar los elementos de línea base que forman parte de un Estudio Ambiental.
 
@@ -133,7 +133,7 @@ Los elementos de línea base en la elaboración de estudios ambientales son la d
 </div>
 
 
-## :large_blue_circle: Módulo 3 - Estudios ambientales - Análisis aplicado
+## :large_blue_circle: Módulo 3. Estudios ambientales - Análisis aplicado
 
 **Objetivo**: Aplicar los conceptos aprendidos en el _Curso de Impacto Ambiental_ y las habilidades computacionales obtenidas en los _Módulos 1 y 2 del componente SIG_, para realizar el análisis ambiental de la zona de proyecto. Cada estudiante investiga y realiza de forma autónoma los análisis requeridos, utilizando como apoyo talleres guía realizados en otros cursos de [rcfdtools](https://github.com/rcfdtools).
 
